@@ -1,10 +1,10 @@
 {
   "ok": true,
   "android": {
-    "version": "1.2.6",
-    "size": 1325758,
-    "url": "https://cdn.jsdelivr.net/gh/cshjfgdjj-ops/pikpak-dl@v126/pikpak-renamer-android-v1.2.6.apk",
-    "notes": "1) 修复：手机端检查更新失败（主接口不通时自动走 jsDelivr 镜像） 2) 顶部广告位"
+    "version": "1.2.7",
+    "size": 1325946,
+    "url": "https://cdn.jsdelivr.net/gh/cshjfgdjj-ops/pikpak-dl@v127/pikpak-renamer-android-v1.2.7.apk",
+    "notes": "1) 顶部广告位支持镜像通道（手机网络拦 workers 时也能显示广告） 2) 修复检查更新失败"
   },
   "windows": {
     "version": "1.2.4",
