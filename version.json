@@ -1,10 +1,10 @@
 {
   "ok": true,
   "android": {
-    "version": "1.2.8",
-    "size": 1330336,
-    "url": "https://cdn.jsdelivr.net/gh/cshjfgdjj-ops/pikpak-dl@v128/pikpak-renamer-android-v1.2.8.apk",
-    "notes": "1) 广告位内嵌默认内容，断网/被墙也能显示 2) 广告与更新检查改多镜像通道"
+    "version": "1.2.9",
+    "size": 1042911,
+    "url": "https://cdn.jsdelivr.net/gh/cshjfgdjj-ops/pikpak-dl@v129/pikpak-renamer-android-v1.2.9.apk",
+    "notes": "固定签名版：以后升级可直接覆盖安装。广告位内嵌默认内容，断网也显示。"
   },
   "windows": {
     "version": "1.2.4",
