@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "android": {
+    "version": "1.2.5",
+    "size": 1325755,
+    "url": "https://cdn.jsdelivr.net/gh/cshjfgdjj-ops/pikpak-dl@v125/pikpak-renamer-android-v1.2.5.apk",
+    "notes": "1) 修复手机端检查更新失败（主接口不通时自动走 jsDelivr 镜像） 2) 顶部广告位"
+  },
+  "windows": {
+    "version": "1.2.4",
+    "size": 11111378,
+    "url": "https://pikpak-license.cshjfgdjj.workers.dev/dl/windows"
+  }
+}
