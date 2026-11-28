@@ -1,15 +1,15 @@
 {
-  "android": {
-    "notes": "WebDAV 登录 + 中文拼音排序（与网盘一致）",
-    "version": "1.3.9",
-    "size": 1046951,
-    "url": "https://cdn.jsdelivr.net/gh/cshjfgdjj-ops/pikpak-dl@v140/pikpak-renamer-android-v1.3.9.apk"
-  },
   "windows": {
-    "notes": "WebDAV 登录 + 中文拼音排序（与网盘一致）",
-    "version": "1.2.13",
-    "size": 11443730,
-    "url": "https://pikpak-license.cshjfgdjj.workers.dev/dl/windows"
+    "url": "https://pikpak-license.cshjfgdjj.workers.dev/dl/windows",
+    "size": 11437458,
+    "notes": "只用 WebDAV 登录，长期有效；名单按拼音排序",
+    "version": "1.2.14"
+  },
+  "android": {
+    "url": "https://cdn.jsdelivr.net/gh/cshjfgdjj-ops/pikpak-dl@v141/pikpak-renamer-android-v1.4.0.apk",
+    "size": 1046373,
+    "notes": "只用 WebDAV 登录，长期有效；名单按拼音排序",
+    "version": "1.4.0"
   },
   "ok": true
 }
