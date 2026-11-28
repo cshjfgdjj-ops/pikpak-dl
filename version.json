@@ -1,5 +1,5 @@
 {
   "windows": {"url":"https://pikpak-proxy-c74.pages.dev/dl/windows","size":11440711,"notes":"电脑端 v1.2.15","version":"1.2.15"},
-  "android": {"url":"https://pikpak-proxy-c74.pages.dev/dl/android","size":1049298,"notes":"手机端 v1.4.4：登录页新增「打开网盘网页」按钮；小屏手机登录页排版适配","version":"1.4.4"},
+  "android": {"url":"https://pikpak-proxy-c74.pages.dev/dl/android","size":1050118,"notes":"手机端 v1.4.6：原文件名单独列出、对照表带状态","version":"1.4.6"},
   "ok": true
 }
