@@ -6,10 +6,10 @@
     "version": "1.2.15"
   },
   "android": {
-    "url": "https://cdn.jsdelivr.net/gh/cshjfgdjj-ops/pikpak-dl@v142/pikpak-renamer-android-v1.4.1.apk",
-    "size": 1046723,
-    "notes": "手机端 v1.4.1：修复模板每份/总数量联动，新增重算总数按钮",
-    "version": "1.4.1"
+    "url": "https://cdn.jsdelivr.net/gh/cshjfgdjj-ops/pikpak-dl@v143/pikpak-renamer-android-v1.4.2.apk",
+    "size": 1048928,
+    "notes": "手机端 v1.4.2：开始只有登录页（上半屏广告位、下半屏登录），登录后进改名页，顶部广告位，右上角三条杠看账号信息",
+    "version": "1.4.2"
   },
   "ok": true
 }
