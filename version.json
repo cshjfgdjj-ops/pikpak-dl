@@ -1,15 +1,13 @@
 {
-  "ok": true,
-  "windows": {
-    "version": "1.2.16",
-    "size": 11440821,
-    "url": "https://pikpak-proxy-c74.pages.dev/dl/windows",
-    "notes": "电脑端 v1.2.16：星紫主题"
-  },
   "android": {
+    "notes": "手机端 v1.4.8：默认广告换成星紫星空图（去掉 AD 字样），广告框配色统一为紫",
     "version": "1.4.8",
-    "size": 1063660,
-    "url": "https://cdn.jsdelivr.net/gh/cshjfgdjj-ops/pikpak-dl@v148/pikpak-renamer-android-v1.4.8.apk",
-    "notes": "手机端 v1.4.8：星紫默认广告图（无 AD 字样），广告框配色统一"
+    "size": 1063660
+  },
+  "windows": {
+    "notes": "电脑端 v1.2.17：修复「点击更新后仍是旧版」——改用 PowerShell 完成替换（支持中文路径），下载后校验文件、失败自动重试并回滚，更新完自动重开",
+    "version": "1.2.17",
+    "size": 11442028,
+    "url": "https://pikpak-proxy-c74.pages.dev/dl/windows"
   }
 }
