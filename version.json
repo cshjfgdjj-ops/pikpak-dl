@@ -1,5 +1,15 @@
 {
-  "windows": {"url":"https://pikpak-proxy-c74.pages.dev/dl/windows","size":11440821,"notes":"电脑端 v1.2.16：星紫界面","version":"1.2.16"},
-  "android": {"url":"https://pikpak-proxy-c74.pages.dev/dl/android","size":1050025,"notes":"手机端 v1.4.7：星紫界面","version":"1.4.7"},
-  "ok": true
+  "ok": true,
+  "windows": {
+    "version": "1.2.16",
+    "size": 11440821,
+    "url": "https://pikpak-proxy-c74.pages.dev/dl/windows",
+    "notes": "电脑端 v1.2.16：星紫主题"
+  },
+  "android": {
+    "version": "1.4.8",
+    "size": 1063660,
+    "url": "https://cdn.jsdelivr.net/gh/cshjfgdjj-ops/pikpak-dl@v148/pikpak-renamer-android-v1.4.8.apk",
+    "notes": "手机端 v1.4.8：星紫默认广告图（无 AD 字样），广告框配色统一"
+  }
 }
