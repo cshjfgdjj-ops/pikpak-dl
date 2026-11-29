@@ -1,13 +1,13 @@
 {
   "android": {
-    "notes": "手机端 v1.4.8：默认广告换成星紫星空图（去掉 AD 字样），广告框配色统一为紫",
-    "version": "1.4.8",
-    "size": 1063660
+    "version": "1.4.9",
+    "notes": "手机端 v1.4.9：操作页广告图也改成整版底图（图铺满横幅、文字压在图上），登录页广告图改为满铺裁切",
+    "size": 1063622
   },
   "windows": {
-    "notes": "电脑端 v1.2.17：修复「点击更新后仍是旧版」——改用 PowerShell 完成替换（支持中文路径），下载后校验文件、失败自动重试并回滚，更新完自动重开",
-    "version": "1.2.17",
-    "size": 11442028,
-    "url": "https://pikpak-proxy-c74.pages.dev/dl/windows"
+    "version": "1.2.18",
+    "url": "https://pikpak-proxy-c74.pages.dev/dl/windows",
+    "size": 18729247,
+    "notes": "电脑端 v1.2.18：广告图改成整版星空底图（铺满标题条、左侧暗化），去掉「广告」角标；更新逻辑仍是上次修好的 PowerShell 替换"
   }
 }
